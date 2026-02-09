@@ -1,0 +1,14 @@
+
+{
+  "appId": "com.autoparts.excellence",
+  "appName": "Sales Pro",
+  "webDir": "dist",
+  "server": {
+    "url": "https://wwwsalespro.lovable.app?forceHideBadge=true",
+    "cleartext": true
+  }
+}
+
+
+
+
